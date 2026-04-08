@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">kotlin-learn-coffeeshop</string>
+    <string name="choose_your_nfavorite_coffee">Choose Your\nFavorite Coffee</string>
+    <string name="get_started">Get Started</string>
+    <string name="search_something">Search something...</string>
+    <string name="popular_coffee">Popular Coffee</string>
+    <string name="cart">Cart</string>
+    <string name="explorer">Explorer</string>
+    <string name="profile">Profile</string>
+</resources>
